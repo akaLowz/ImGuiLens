@@ -6,7 +6,8 @@
 
 A lightweight Windows workbench that turns loose ImGui snippets, archives and full projects into live, inspectable windows.
 
-[![Download](https://img.shields.io/badge/Download-v1.0.0%20%C2%B7%20Windows%20x64-2ea043?style=for-the-badge&logo=windows11&logoColor=white)](release/ImGuiLens-win64.zip)
+[![Download](https://img.shields.io/badge/Download-v1.0.0%20%C2%B7%20Windows%20x64-2ea043?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/akaLowz/ImGuiLens/releases/latest)
+[![GitHub stars](https://img.shields.io/github/stars/akaLowz/ImGuiLens?style=for-the-badge&logo=github&label=Stars&color=f5c542)](https://github.com/akaLowz/ImGuiLens/stargazers)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#runtime-requirements)
 [![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](#build-from-source)
 [![Dear ImGui](https://img.shields.io/badge/Dear%20ImGui-1.93.2-ff69b4?style=for-the-badge)](https://github.com/ocornut/imgui)
@@ -40,7 +41,7 @@ Import a folder, a `.zip`, `.rar`, `.7z` or `.tar`, or just a loose `.cpp` file.
 
 Get the ready-to-run portable build:
 
-1. Download **[`release/ImGuiLens-win64.zip`](release/ImGuiLens-win64.zip)**.
+1. Download **[`ImGuiLens-win64.zip`](https://github.com/akaLowz/ImGuiLens/releases/latest/download/ImGuiLens-win64.zip)** from the [latest release](https://github.com/akaLowz/ImGuiLens/releases/latest).
 2. Extract it anywhere.
 3. Run `ImGuiLens.exe`.
 
@@ -53,11 +54,12 @@ ImGuiLens-win64/
   imgui_core.lib      import library used when snippets are compiled
   sdk/imgui/          Dear ImGui headers copied next to the app
   examples/           example snippets ready to import
+  licenses/           third-party license texts
   README.md
   LICENSE
 ```
 
-> Prefer GitHub Releases? Upload `release/ImGuiLens-win64.zip` as a release asset and update the download badge/link to point to it.
+> A copy of the same archive is also kept in [`release/`](release/) for convenience.
 
 ## Quick start
 
@@ -148,7 +150,8 @@ Dear ImGui 1.93.2 WIP (docking branch) is vendored in `third_party/imgui` and st
 │   ├── imguilens_icon.png     icon master: logo on a white rounded plate
 │   └── imguilens.ico          multi-size Windows application icon
 ├── docs/
-│   └── screenshot.png
+│   ├── screenshot.png         in-app screenshot used in this README
+│   └── social-preview.png     GitHub social preview card (1280x640)
 ├── examples/                  importable example snippets
 │   ├── entry_export.cpp       function mode
 │   ├── hello_snippet.cpp      body mode
