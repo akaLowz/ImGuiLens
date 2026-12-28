@@ -1,10 +1,6 @@
-<div align="center">
-
 # ImGuiLens v1.0.0
 
 **Drop in Dear ImGui code. Watch it compile and run — instantly.**
-
-</div>
 
 ## Highlights
 
@@ -21,9 +17,7 @@
 
 ## Download
 
-| File | Description |
-| --- | --- |
-| `ImGuiLens-win64.zip` | Portable Windows x64 build (extract and run `ImGuiLens.exe`) |
+- **ImGuiLens-win64.zip** — portable Windows x64 build (extract and run `ImGuiLens.exe`)
 
 ## Requirements
 
@@ -31,20 +25,6 @@
 - Visual Studio 2022 or newer with the MSVC x64 toolchain and Windows 10/11 SDK for compiling snippets and projects
 - WinRAR (`UnRAR.exe`) or 7-Zip for `.rar` archives and `.rar` export; `.zip` and `.tar` work out of the box
 - Internet access for the optional **Crack** button (downloads John the Ripper once) and for portable `7za.exe` on encrypted archives without 7-Zip installed
-
-## Package contents
-
-```text
-ImGuiLens-win64/
-  ImGuiLens.exe
-  imgui_core.dll
-  imgui_core.lib
-  sdk/imgui/
-  examples/
-  licenses/
-  README.md
-  LICENSE
-```
 
 ## Quick start
 
